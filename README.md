@@ -39,11 +39,11 @@
 **Recently shipped**
 
 <!-- recent:start -->
-- [Outlook's calendar tools get the same limits Google's have](https://github.com/braydenscuffham2-coder/pip-ai/commit/840d1be25edabc467be252c02ff1cddad7b119e6) · `pip-ai` · Nov 27
-- [After a phone call the owner gets a short note](https://github.com/braydenscuffham2-coder/pip-ai/commit/7e3f9ca391e07b5839ba8024e0866aeb8c6480de) · `pip-ai` · Nov 27
-- [Messages from the team reach the owner](https://github.com/braydenscuffham2-coder/pip-ai/commit/5138c5f3f70095585edc85c14ac12afe17fab525) · `pip-ai` · Nov 27
-- [A call turn wastes no time before it thinks; failure lines promise nothing false](https://github.com/braydenscuffham2-coder/pip-ai/commit/410ec9f39bd7ae8d58f6209dcf0a6fedfa58d400) · `pip-ai` · Nov 27
-- [A phone reply is whole: no thinking first on a call, never cut mid-sentence](https://github.com/braydenscuffham2-coder/pip-ai/commit/387fabfceda255b20be093ed1918ff8e9f96f4f0) · `pip-ai` · Nov 27
+- [A teammate that only talks is never stranded at review](https://github.com/braydenscuffham2-coder/pip-ai/commit/8ef0bec84e368487cb467a2fc97218719542db54) · `pip-ai` · Nov 28
+- [The Forge can act on what its reviewer asks](https://github.com/braydenscuffham2-coder/pip-ai/commit/69be5847e83e81220fc6e2a947d0e4ac7cd139b4) · `pip-ai` · Nov 28
+- [The review sorts what a rewrite can fix from what only a person can settle](https://github.com/braydenscuffham2-coder/pip-ai/commit/db562c9b259f76a0bf72fdc71a18da50f9f0e78c) · `pip-ai` · Nov 28
+- [A slimmed saved scan is never served as a full read](https://github.com/braydenscuffham2-coder/pip-ai/commit/fcf45814dbce0baaa7d7aa6cc971ea8fe55b603a) · `pip-ai` · Nov 28
+- [The Forge's independent review runs on Pip's own key](https://github.com/braydenscuffham2-coder/pip-ai/commit/e25324db50805a0a6c88fe5c82cb34c3b6ae7eb9) · `pip-ai` · Nov 27
 <!-- recent:end -->
 
 <sub>Updated daily from my public commits by a GitHub Action in this repo.</sub>
